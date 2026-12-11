@@ -2,6 +2,10 @@
 
 An unofficial, lightweight Python API wrapper for the "Military Commercial Joint Stock Bank" (MBBank) personal accounts.
 
+> [!IMPORTANT]
+> This library is no longer working due to MBBank shutdown Internet Banking look at [#118](https://github.com/thedtvn/MBBank/issues/118)
+> It's been a great journey. Thank you!
+
 > [!WARNING]
 > This library is unofficial and not endorsed by MBBank. Use it at your own risk.
 
@@ -93,9 +97,3 @@ This project is not affiliated with MBBank. Use it responsibly and at your own r
 The author is not liable for any damage or loss resulting from the use of this library.
 
 Always ensure you comply with MBBank's terms of service and security guidelines when using this API.
-
-## Legal
-
-Any takedown requests or legal problems from MBBank can contact the author at:
-
-- Email: mbbanklib-legal@thedt.id.vn
